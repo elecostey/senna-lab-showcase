@@ -1,6 +1,6 @@
 # Senna Lab
 
-**Personalized analytics for League of Legends Senna players.**
+**Personalized analytics for League of Legends Senna Support players.**
 
 Senna Lab is an independently developed analytics platform designed to help players understand their individual performance, explore build strategies and make more informed decisions through historical match data.
 
