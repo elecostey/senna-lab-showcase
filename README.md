@@ -6,6 +6,10 @@ Senna Lab is an independently developed analytics platform designed to help play
 
 Unlike traditional statistics platforms that primarily focus on global win rates and popular builds, Senna Lab focuses on discovering what works for a particular player under specific match conditions.
 
+## About this repository
+
+This repository serves as the public showcase of Senna Lab, highlighting its capabilities, product design and ongoing development. The application's source code, proprietary analytical engine and recommendation logic remain private.
+
 ## Key Features
 
 ### Personalized Performance Dashboard
