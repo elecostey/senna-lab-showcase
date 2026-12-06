@@ -44,19 +44,19 @@ The objective is not simply to identify the most popular build, but to help play
 
 A comprehensive overview of individual player performance, featuring build archetype comparisons, item purchase order analysis, rune performance and interactive match filtering.
 
-*Interactive overview of historical player performance.*
+![Performance Dashboard](screenshots/dashboard.png)
 
 ### Contextual Performance Analysis
 
 Explore how personal performance changes depending on enemy and allied team compositions, champion matchups, build archetypes, item choices and rune configurations. Combine multiple filters to investigate specific gameplay scenarios.
 
-*Detailed comparison of builds, items and purchase orders.*
+![Contextual Performance Analysis](screenshots/contextual-analysis.png)
 
 ### Filtered Match History
 
 Inspect the individual matches behind aggregated statistics, including item builds, rune configurations, allied and enemy champions, KDA and Support Impact. Applied filters allow users to examine the historical matches relevant to their analysis.
 
-*Explore how performance changes depending on allied and enemy teams.*
+![Filtered Match History](screenshots/match-history.png)
 
 ## Future Development
 
